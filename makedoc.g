@@ -7,6 +7,13 @@ if fail = LoadPackage("AutoDoc", ">= 2019.04.10") then
     Error("AutoDoc 2019.04.10 or newer is required");
 fi;
 
-AutoDoc(rec( scaffold := rec( MainPage := false ),
-             extract_examples := rec( skip_empty_in_numbering := false ),
-             gapdoc := rec( main := "manual.xml" )));
+AutoDoc(rec(
+    scaffold := rec(
+        includes := [ "chapters.xml" ],
+        bib := "sla",
+        entities := rec(
+            SLA := "<Package>SLA</Package>",
+        ),
+    ),
+    extract_examples := rec( skip_empty_in_numbering := false ),
+));
