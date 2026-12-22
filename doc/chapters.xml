@@ -1915,7 +1915,7 @@ algebra. This is the same as in the previous function.
 This function returns a list containing the edges of the inclusion graph
 of the semisimple subalgebras returned by the previous function. An edge
 is represented by a list of two integers. If the edge <A>[ i, j ]</A> occurs,
-then this means that the subalgebra on position <A>j</A> in the list is
+then this means that the subalgebra in position <A>j</A> in the list is
 linearly equivalent to a subalgebra of the subalgebra in position <A>i</A>.
 <P/>
 Only the maximal subalgebras are considered; so if we have edges <A>[ i, j ]</A>
